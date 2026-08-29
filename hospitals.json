@@ -1,0 +1,58 @@
+// [
+//     {
+//         "name": "Primary Health Centre",
+//         "type": "PHC",
+//         "location": "Tekkali",
+//         "distance": "2.4 km",
+//         "phone": "108"
+//     },
+//     {
+//         "name": "Government Hospital",
+//         "type": "Government Hospital",
+//         "location": "Tekkali",
+//         "distance": "5.8 km",
+//         "phone": "108"
+//     },
+//     {
+//         "name": "Community Health Centre",
+//         "type": "CHC",
+//         "location": "Narasannapeta",
+//         "distance": "12.1 km",
+//         "phone": "108"
+//     }
+// ]
+
+{
+  "facilities": [
+    {
+      "id": "h1",
+      "name": "Community Health Center (Demo)",
+      "type": "Primary Health Center",
+      "location": "Village Main Road",
+      "distance_km": 2.5,
+      "phone": "+91-12345-67890",
+      "services": ["General checkup", "Maternity", "Vaccination"],
+      "emergency": true
+    },
+    {
+      "id": "h2",
+      "name": "District Hospital (Demo)",
+      "type": "General Hospital",
+      "location": "Near Bus Stand",
+      "distance_km": 8.0,
+      "phone": "+91-98765-43210",
+      "services": ["Surgery", "Orthopedics", "Pediatrics", "Emergency"],
+      "emergency": true
+    },
+    {
+      "id": "h3",
+      "name": "Private Clinic (Demo)",
+      "type": "Clinic",
+      "location": "Market Street",
+      "distance_km": 1.2,
+      "phone": "+91-99887-76655",
+      "services": ["Family medicine", "Diabetes care", "Minor procedures"],
+      "emergency": false
+    }
+  ]
+}
